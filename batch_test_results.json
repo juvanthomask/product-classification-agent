@@ -1,0 +1,115 @@
+[
+  {
+    "success": true,
+    "name": "L'Oreal Paris Elvive Total Repair 5 Shampoo",
+    "description": "Repairing shampoo for damaged hair with ceramide and protein. Restores 5 signs of damage: hair fall, dryness, roughness, dullness, split ends. Sulfate-free formula. 12.6 fl oz. $6.99",
+    "classification": {
+      "category": "Hair Care Products",
+      "subcategory": "Cleansing Products",
+      "product_group": "Shampoos",
+      "confidence_score": 0.98
+    },
+    "key_attributes": {
+      "brand": "L'Oreal Paris",
+      "hair_concerns": [
+        "Damage Repair",
+        "Strengthening",
+        "Moisturizing",
+        "Shine"
+      ],
+      "price_range": "Under $10",
+      "key_ingredients": [
+        "Ceramide",
+        "Protein"
+      ]
+    }
+  },
+  {
+    "success": true,
+    "name": "Rogaine Women's 5% Minoxidil Foam Hair Regrowth Treatment",
+    "description": "FDA-approved hair regrowth treatment for women with hereditary hair loss. Contains 5% minoxidil. Clinically proven results in 12 weeks. Apply twice daily to scalp. Easy-to-use foam formula. 4-month supply. $49.99",
+    "classification": {
+      "category": "Hair Growth Products",
+      "subcategory": "Hair Growth Serums",
+      "product_group": "Growth Stimulating Serums",
+      "confidence_score": 0.98
+    },
+    "key_attributes": {
+      "brand": "Rogaine",
+      "hair_concerns": [
+        "Hair Growth",
+        "Thickening",
+        "Scalp Care"
+      ],
+      "price_range": "$30-$50",
+      "key_ingredients": [
+        "Minoxidil 5%"
+      ]
+    }
+  },
+  {
+    "success": true,
+    "name": "Scunci No Damage Hair Ties",
+    "description": "Gentle hair elastics that won't damage or break hair. Soft fabric coating prevents snagging. Assorted neutral colors. 32 count pack. $3.99",
+    "classification": {
+      "category": "Hair Accessories",
+      "subcategory": "Hair Clips & Bands",
+      "product_group": "Hair Ties",
+      "confidence_score": 0.99
+    },
+    "key_attributes": {
+      "brand": "Scunci",
+      "hair_concerns": [
+        "Damage Repair"
+      ],
+      "price_range": "Under $10",
+      "key_ingredients": []
+    }
+  },
+  {
+    "success": true,
+    "name": "TRESemm\u00e9 Keratin Smooth Heat Protectant Spray",
+    "description": "Heat protection spray up to 450\u00b0F with keratin and marula oil. Reduces frizz and adds shine. For all hair types. Leave-in formula. 8 fl oz. $4.99",
+    "classification": {
+      "category": "Hair Care Products",
+      "subcategory": "Conditioning Products",
+      "product_group": "Leave-in Treatments",
+      "confidence_score": 0.98
+    },
+    "key_attributes": {
+      "brand": "TRESemm\u00e9",
+      "hair_concerns": [
+        "Anti-Frizz",
+        "Shine",
+        "Damage Repair",
+        "Strengthening"
+      ],
+      "price_range": "Under $10",
+      "key_ingredients": [
+        "Keratin",
+        "Marula Oil"
+      ]
+    }
+  },
+  {
+    "success": true,
+    "name": "Conair 1875 Watt Pro Hair Dryer",
+    "description": "Professional ionic hair dryer with ceramic technology. 3 heat and 2 speed settings. Cool shot button. Reduces frizz and adds shine. Includes concentrator and diffuser. $29.99",
+    "classification": {
+      "category": "Hair Tools (Powered)",
+      "subcategory": "Hair Dryers & Styling Tools",
+      "product_group": "Hair Dryers",
+      "confidence_score": 0.99
+    },
+    "key_attributes": {
+      "brand": "Conair",
+      "hair_concerns": [
+        "Anti-Frizz",
+        "Shine",
+        "Volume"
+      ],
+      "price_range": "$20-$30",
+      "key_ingredients": []
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "success": true,
+    "name": "Scunci No Damage Hair Ties",
+    "description": "Gentle hair elastics that won't damage or break hair. Soft fabric coating prevents snagging. Assorted neutral colors. 32 count pack. $3.99",
+    "extracted_attributes": {
+      "hair_type": null,
+      "hair_texture": null,
+      "hair_concern": [],
+      "application_method": "None",
+      "size_volume": null,
+      "sulfate_free": false,
+      "color_safe": false,
+      "key_ingredients": [],
+      "brand": "Scunci",
+      "price_range": "Under $10",
+      "professional_grade": false
+    },
+    "classification": {
+      "category": "Hair Accessories",
+      "subcategory": "Hair Clips & Bands",
+      "product_group": "Hair Ties",
+      "confidence_score": 1.0
+    }
+  }
+]

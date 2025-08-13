@@ -165,32 +165,108 @@ class ProductParser:
         
         return attributes
     
+    def _get_taxonomy_for_prompt(self) -> str:
+        """Generate formatted taxonomy structure for AI prompt"""
+        taxonomy_text = ""
+        
+        try:
+            categories = self.taxonomy.get('taxonomy_structure', {}).get('category', {})
+            
+            for cat_key, cat_data in categories.items():
+                category_name = cat_data.get('name', cat_key)
+                taxonomy_text += f"\n{category_name}:\n"
+                
+                subcategories = cat_data.get('subcategories', {})
+                for subcat_key, subcat_data in subcategories.items():
+                    subcat_name = subcat_data.get('name', subcat_key)
+                    taxonomy_text += f"  - {subcat_name}:\n"
+                    
+                    product_groups = subcat_data.get('product_groups', {})
+                    for pg_key, pg_data in product_groups.items():
+                        pg_name = pg_data.get('name', pg_key)
+                        taxonomy_text += f"    → {pg_name}\n"
+                        
+                        # Add specific product types if available
+                        products = pg_data.get('products', [])
+                        if products:
+                            product_list = ', '.join(products[:5])  # Show first 5
+                            if len(products) > 5:
+                                product_list += f" (and {len(products)-5} more)"
+                            taxonomy_text += f"      ({product_list})\n"
+        
+        except Exception as e:
+            # Fallback to basic structure if parsing fails
+            taxonomy_text = """
+Hair Care Products:
+  - Cleansing Products → Shampoos (Clarifying, Moisturizing, Color-Safe, Sulfate-Free, Dry, Anti-Dandruff, Volumizing, Curl-Specific, Baby, Medicated)
+  - Cleansing Products → Co-washes & Cleansing Conditioners (Cleansing Conditioners, Low-Poo, No-Poo, Micellar Cleansers)
+  - Conditioning Products → Rinse-out Conditioners (Daily, Deep, Color-Safe, Volumizing, Curl-Specific, Protein, Moisturizing)
+  - Conditioning Products → Leave-in Treatments (Leave-in Conditioners, Hair Serums, Hair Oils, Heat Protectants, Detangling Sprays, Hair Primers, Split End Treatments)
+  - Styling Products → Gels & Styling Creams (Hair Gels, Styling Creams, Hair Wax/Pomade, Hair Mousse/Foam, Curl Creams, Hair Paste, Hair Clay)
+  - Styling Products → Sprays & Finishing Products (Hair Sprays, Texturizing Sprays, Sea Salt Sprays, Shine Sprays, Volume Sprays, Anti-Humidity Sprays, Thermal Protection Sprays)
+  - Hair Color Products → Hair Dyes & Colors (Permanent, Semi-Permanent, Temporary, Hair Chalk/Color Sprays, Color-Depositing Conditioners, Hair Toners, Root Touch-Up)
+  - Hair Treatment Products → Masks & Deep Treatments (Hair Masks, Protein Treatments, Moisturizing Treatments, Repair Treatments, Scalp Masks, Overnight Treatments, Bond Building Treatments)
+  - Hair Growth Products → Hair Growth Serums (Growth Stimulating, Hair Loss Prevention, Scalp Stimulating Treatments, DHT Blockers, Follicle Strengthening)
+  - Scalp Care Products → Scalp Treatments (Scalp Scrubs, Scalp Tonics, Anti-Dandruff Treatments, Scalp Moisturizers, Scalp Serums, Scalp Oils)
+  - Hair Tools (Powered) → Hair Dryers & Styling Tools (Hair Dryers, Curling Irons, Hair Straighteners, Hot Rollers, Hair Clippers, Curling Wands, Multi-Styling Tools)
+  - Hair Accessories → Hair Clips & Bands (Hair Clips, Hair Ties, Headbands, Bobby Pins, Hair Barrettes, Hair Scrunchies, Hair Pins)
+
+Hair Removal/Masking Products:
+  - Shaving Products → Razors & Blades (Disposable, Safety, Electric, Replacement Blades, Straight Razors)
+  - Hair Removal Products → Hair Removal Creams (Depilatory Creams, Hair Removal Gels, Sensitive Skin Formulas, Face Hair Removal Creams)
+"""
+        
+        return taxonomy_text.strip()
+    
     def create_ai_prompt(self, name: str, description: str) -> str:
-        """Create AI prompt for advanced attribute extraction"""
+        """Create AI prompt for advanced attribute extraction and classification"""
+        
+        # Get taxonomy structure for the prompt
+        taxonomy_structure = self._get_taxonomy_for_prompt()
+        
         return f"""
-        You are an expert hair care product analyst. Extract detailed product attributes from the following product information.
+        You are an expert hair care product analyst with access to our complete product taxonomy. 
+        
+        PRODUCT TAXONOMY STRUCTURE:
+        {taxonomy_structure}
 
         Product Name: {name}
         Product Description: {description}
 
-        Please extract and return a JSON object with the following attributes (use null for unknown values):
+        Please extract detailed attributes AND classify this product into our taxonomy structure.
+        Return a JSON object with the following format:
 
         {{
-            "hair_concern": ["Volume", "Damage Repair", "Color Protection", "Anti-Frizz", "Curl Definition", "Shine", "Strengthening", "Moisturizing", "Oil Control", "Scalp Care", "Hair Growth", "Thickening"],
-            "application_method": "Rinse-Out|Leave-In|Spray|Foam|Cream|Oil|Gel|Powder|Wax|Clay",
-            "scent": "description of scent or 'Unscented'",
-            "heat_protection": "None|Up to 350°F|Up to 400°F|Up to 450°F|Professional Grade",
-            "key_ingredients": ["list of active ingredients"],
-            "technology": ["Fermented Ingredients", "Microbiome Care", "pH Balancing", "Anti-Aging", "Bond Building", "Color Lock", "Thermal Protection", "Scalp Stimulation", "Follicle Strengthening"],
-            "hair_porosity": "Low Porosity|High Porosity|Normal Porosity|All Porosity Levels",
-            "specialty_features": ["Anti-Dandruff", "Anti-Lice", "Scalp Soothing", "Growth Stimulating", "Thickening", "Detangling", "Anti-Static", "Humidity Resistant", "Long-Lasting Hold", "Flexible Hold", "Strong Hold"],
-            "target_demographic": ["Women", "Men", "Kids", "Teens", "Professional Use", "All Ages"],
-            "usage_frequency": "Daily|Weekly|Bi-Weekly|Monthly|As Needed",
-            "brand": "extracted brand name",
-            "product_line": "extracted product line if mentioned"
+            "attributes": {{
+                "hair_concern": ["Volume", "Damage Repair", "Color Protection", "Anti-Frizz", "Curl Definition", "Shine", "Strengthening", "Moisturizing", "Oil Control", "Scalp Care", "Hair Growth", "Thickening"],
+                "application_method": "Rinse-Out|Leave-In|Spray|Foam|Cream|Oil|Gel|Powder|Wax|Clay",
+                "scent": "description of scent or 'Unscented'",
+                "heat_protection": "None|Up to 350°F|Up to 400°F|Up to 450°F|Professional Grade",
+                "key_ingredients": ["list of active ingredients"],
+                "technology": ["Fermented Ingredients", "Microbiome Care", "pH Balancing", "Anti-Aging", "Bond Building", "Color Lock", "Thermal Protection", "Scalp Stimulation", "Follicle Strengthening"],
+                "hair_porosity": "Low Porosity|High Porosity|Normal Porosity|All Porosity Levels",
+                "specialty_features": ["Anti-Dandruff", "Anti-Lice", "Scalp Soothing", "Growth Stimulating", "Thickening", "Detangling", "Anti-Static", "Humidity Resistant", "Long-Lasting Hold", "Flexible Hold", "Strong Hold"],
+                "target_demographic": ["Women", "Men", "Kids", "Teens", "Professional Use", "All Ages"],
+                "usage_frequency": "Daily|Weekly|Bi-Weekly|Monthly|As Needed",
+                "brand": "extracted brand name",
+                "product_line": "extracted product line if mentioned"
+            }},
+            "classification": {{
+                "category": "exact category name from taxonomy",
+                "subcategory": "exact subcategory name from taxonomy", 
+                "product_group": "exact product group name from taxonomy",
+                "product_type": "most specific product type from taxonomy",
+                "confidence_score": 0.95,
+                "reasoning": "brief explanation for classification choice"
+            }}
         }}
 
-        Only include attributes that can be clearly determined from the product information. Use exact values from the provided options.
+        CLASSIFICATION RULES:
+        - Use EXACT names from the provided taxonomy structure
+        - Choose the most specific classification possible
+        - Confidence score should reflect certainty (0.0-1.0)
+        - Consider product function, ingredients, and target use
+        - Only include attributes that can be clearly determined from the product information
         """
     
     def extract_ai_attributes(self, name: str, description: str) -> Dict[str, Any]:
@@ -229,7 +305,17 @@ class ProductParser:
             elif '```' in ai_response:
                 ai_response = ai_response.split('```')[1].strip()
             
-            return json.loads(ai_response)
+            parsed_response = json.loads(ai_response)
+            
+            # Handle new format with attributes and classification sections
+            if 'attributes' in parsed_response and 'classification' in parsed_response:
+                return {
+                    'ai_attributes': parsed_response['attributes'],
+                    'ai_classification': parsed_response['classification']
+                }
+            else:
+                # Fallback for old format
+                return {'ai_attributes': parsed_response, 'ai_classification': {}}
             
         except requests.exceptions.RequestException as e:
             print(f"API request failed: {e}")
@@ -334,11 +420,12 @@ class ProductParser:
         basic_attrs = self.extract_basic_attributes(name, description)
         
         # Extract AI attributes if enabled
-        ai_attrs = {}
+        ai_response = {}
         if use_ai:
-            ai_attrs = self.extract_ai_attributes(name, description)
+            ai_response = self.extract_ai_attributes(name, description)
         
-        # Combine attributes
+        # Combine attributes (prioritize AI attributes over basic ones)
+        ai_attrs = ai_response.get('ai_attributes', {})
         combined_attrs = {**basic_attrs, **ai_attrs}
         
         # Set required fields
@@ -348,8 +435,21 @@ class ProductParser:
         # Create ProductAttributes object
         attributes = ProductAttributes(**combined_attrs)
         
-        # Classify product
-        classification = self.classify_product(name, description)
+        # Get classification (prefer AI classification over rule-based)
+        ai_classification = ai_response.get('ai_classification', {})
+        
+        if ai_classification and ai_classification.get('category'):
+            # Use AI classification
+            classification = ProductClassification(
+                category=ai_classification.get('category'),
+                subcategory=ai_classification.get('subcategory'),
+                product_group=ai_classification.get('product_group'),
+                product_type=ai_classification.get('product_type'),
+                confidence_score=ai_classification.get('confidence_score', 0.0)
+            )
+        else:
+            # Fallback to rule-based classification
+            classification = self.classify_product(name, description)
         
         # Extract brand and product line from attributes if classification doesn't have them
         if attributes.brand:
