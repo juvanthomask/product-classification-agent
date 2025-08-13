@@ -1,0 +1,26 @@
+Attribute_Category,Attribute_Name,Data_Type,Options,Required,Description,Examples
+Basic,Hair_Type,Select,"Oily,Dry,Normal,Combination,All Hair Types",Recommended,Target hair type for product,"Dry, Oily, Normal"
+Basic,Hair_Texture,Select,"Fine,Medium,Thick,Coarse,All Textures",Recommended,Target hair texture,"Fine, Thick, Coarse"
+Basic,Hair_Concern,Multi_Select,"Volume,Damage Repair,Color Protection,Anti-Frizz,Curl Definition,Shine,Strengthening,Moisturizing,Oil Control,Scalp Care",Recommended,Primary hair concerns addressed,"Volume, Damage Repair, Shine"
+Basic,Application_Method,Select,"Rinse-Out,Leave-In,Spray,Foam,Cream,Oil,Gel,Powder",Recommended,How product is applied,"Rinse-Out, Leave-In, Spray"
+Basic,Size_Volume,Text,,Required,Product size with units,"12.6 fl oz, 250ml, 8 oz"
+Basic,Scent,Text,,Optional,Product fragrance description,"Unscented, Floral, Citrus, Vanilla"
+Formulation,Sulfate_Free,Boolean,"True,False",Optional,Free of sulfates,True/False
+Formulation,Paraben_Free,Boolean,"True,False",Optional,Free of parabens,True/False
+Formulation,Silicone_Free,Boolean,"True,False",Optional,Free of silicones,True/False
+Formulation,Organic,Boolean,"True,False",Optional,Organic certified,True/False
+Formulation,Vegan,Boolean,"True,False",Optional,Vegan formulation,True/False
+Formulation,Cruelty_Free,Boolean,"True,False",Optional,Not tested on animals,True/False
+Formulation,Color_Safe,Boolean,"True,False",Optional,Safe for color-treated hair,True/False
+Formulation,Heat_Protection,Select,"None,Up to 350°F,Up to 400°F,Up to 450°F,Professional Grade",Optional,Level of heat protection,"Up to 450°F, Professional Grade"
+Formulation,UV_Protection,Boolean,"True,False",Optional,UV protection included,True/False
+Advanced,Key_Ingredients,Multi_Select,"Keratin,Argan Oil,Coconut Oil,Biotin,Collagen,Hyaluronic Acid,Peptides,Vitamins,Plant Extracts,Essential Oils,Probiotics,Ceramides",Optional,Primary active ingredients,"Argan Oil, Keratin, Vitamins"
+Advanced,Technology,Multi_Select,"Fermented Ingredients,Microbiome Care,pH Balancing,Anti-Aging,Bond Building,Color Lock,Thermal Protection",Optional,Special technologies used,"Bond Building, pH Balancing"
+Advanced,Hair_Porosity,Select,"Low Porosity,High Porosity,Normal Porosity,All Porosity Levels",Optional,Target hair porosity level,"Low Porosity, All Porosity Levels"
+Advanced,Specialty_Features,Multi_Select,"Anti-Dandruff,Anti-Lice,Scalp Soothing,Growth Stimulating,Thickening,Detangling,Anti-Static,Humidity Resistant",Optional,Special product features,"Anti-Dandruff, Thickening, Detangling"
+Product_Details,Brand,Text,,Required,Product brand name,"Pantene, Moroccanoil, L'Oreal"
+Product_Details,Product_Line,Text,,Optional,Product line or collection name,"Pro-V, Treatment, Elvive"
+Product_Details,Product_Name,Text,,Required,Full product name,"Daily Moisture Renewal Shampoo"
+Product_Details,Description,Textarea,,Required,Product description,Full product description text
+Product_Details,Price_Range,Select,"Under $10,$10-$20,$20-$30,$30-$50,$50-$100,Over $100",Optional,Product price category,"$20-$30, $50-$100"
+Product_Details,Target_Demographic,Multi_Select,"Women,Men,Kids,Teens,Professional Use,All Ages",Optional,Target customer group,"Women, All Ages"

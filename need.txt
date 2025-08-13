@@ -1,0 +1,95 @@
+Hi Juvan, 
+
+Our company intends to add Hair Care products in future. We have been tasked to understand from other retailers of similar products and create a tree (Hierarchy Taxonomy) of product. This could be:
+department	brand_optional	product_line	category	subcategory	product_group_name	
+This needs to be validate. 
+Finally we need to create Product Attributes (fields) with their drop down values. 
+Please review attached documents. 
+
+Let us schedule call to go over this. 
+
+Thanks,
+Sunil
+
+
+From: "Khinvasara, Sunil" <Sunil.Khinvasara@JTV.com>
+Date: Wednesday, August 6, 2025 at 10:58 AM
+To: "Kluempke, Lori" <lori.kluempke@jtv.com>, "Scarpino, Christa" <Christa.Scarpino@JTV.com>
+Cc: "Sichel, Bart" <Bart.Sichel@JTV.com>, "Xavier, Saju" <Saju.Xavier@JTV.com>
+Subject: Re: New product categories and PIM attributes
+
+Hi Lori, 
+
+Thank you for quickly adding few items. Please review entries in last 3 records in this table
+
+https://airtable.com/invite/l?inviteId=invWlvnQSTxCP4kEw&inviteToken=4fd23c44394ac6917f16513a0e98519e552e568297da5012f3bd9bb8cb91d364&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts
+
+The attributes were not generated. You may review product descriptions on other entries and see if we need to revise descriptions to include attributes. The set is not perfect but it is something that we can build a robust one down the road where the AI agent continuously learns and improves. 
+
+Thanks,
+Sunil
+
+
+From: "Kluempke, Lori" <lori.kluempke@jtv.com>
+Date: Wednesday, August 6, 2025 at 10:41 AM
+To: "Khinvasara, Sunil" <Sunil.Khinvasara@JTV.com>, "Scarpino, Christa" <Christa.Scarpino@JTV.com>
+Cc: "Sichel, Bart" <Bart.Sichel@JTV.com>, "Xavier, Saju" <Saju.Xavier@JTV.com>
+Subject: RE: New product categories and PIM attributes
+
+Hi Sunil,
+
+Thank you for the update and for outlining the process to get started with AI-driven structured categorization. I appreciate your efforts in exploring setting up the initial product hierarchy and the data collection flow.
+
+I’ve entered three products from the Meaningful Beauty line into the form as requested. As we move forward, I wanted to highlight an important consideration: when developing new PIM categories—especially as we expand into new departments—it will be critical to ensure that these structures and attribute frameworks are robust and scalable. Rather than focusing attributes solely on individual brands or current items under review, our solution will need to support a broad and growing assortment of product types and future listings. Ideally, the AI model should anticipate the need for flexibility and extensibility as our product lines evolve.
+
+I look forward to seeing how the AI interprets the initial training examples. Please let us know what the first round of results shows, and we can discuss any refinements needed to ensure the solution can support both our immediate and long-term needs.
+
+Thanks again for exploring this initiative!
+Lori
+
+From: Khinvasara, Sunil <Sunil.Khinvasara@JTV.com> 
+Sent: Wednesday, August 6, 2025 10:13 AM
+To: Kluempke, Lori <lori.kluempke@jtv.com>; Scarpino, Christa <Christa.Scarpino@JTV.com>
+Cc: Sichel, Bart <Bart.Sichel@JTV.com>; Xavier, Saju <Saju.Xavier@JTV.com>
+Subject: New product categories and PIM attributes
+
+Hi Lori and Christa, 
+Following up on our meeting with Christa — I have explored using AI for structured categorization of new products. It looks promising. We will need some initial training data to get started.
+At your convenience, please share a few sample product entries we can use for training.
+In the meantime, I have drafted a basic product hierarchy that the AI will follow:
+•	Department 
+o	Category 
+	Sub-Category 
+	Product Type 
+	Fields (Attributes)
+This structure is a starting point and will evolve with more data and insights.
+To test things out, please use the form below to enter a few potential new products. It just needs:
+1.	Product Name – how it might appear on our site
+2.	Description – include key details like color, origin, brand, product type, etc.
+🔗 Form link
+The form sends data to ChatGPT via Zapier and updates Airtable. Once this is validated, we plan to hand it off to the Kochi team to build it into a self-learning AI tool. Once you send few products I will revert back with results of AI and we will take up from there. 
+Thanks!
+Sunil
+
+From: "Khinvasara, Sunil" <Sunil.Khinvasara@JTV.com>
+Date: Thursday, July 31, 2025 at 7:17 PM
+To: "Kluempke, Lori" <lori.kluempke@jtv.com>
+Cc: "Xavier, Saju" <Saju.Xavier@JTV.com>
+Subject: Meeting notes:
+
+1. Meeting with Christa
+Action Items:
+•	Prepare the Kochi team to develop a structured grid for new product types, categories, sub-categories, and corresponding field lists.
+•	Christa will share an example to guide the development process.
+•	Explore the feasibility of using AI to automate this task in the future.
+2. Meeting with Tolly
+Areas where Kochi team support is needed:
+•	IT/Software/Dashboard for Warehouse – Lead: Under Todd
+•	Analytics – Lead: Under Sanjay
+•	Data Entry Tasks: Under BPO
+Action Item:
+•	Tolly to follow up with Melissa to determine if her team requires additional support.
+Let me know if I missed anything. Copying Saju.
+Thanks,
+Sunil
+

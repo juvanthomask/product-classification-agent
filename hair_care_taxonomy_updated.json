@@ -1,0 +1,551 @@
+{
+  "taxonomy_structure": {
+    "segment": "Beauty/Personal Care/Hygiene",
+    "family": "Hair Products",
+    "brand": "JTV",
+    "product_line": "[Product Line Name]",
+    "category": {
+      "hair_care_products": {
+        "name": "Hair Care Products",
+        "subcategories": {
+          "cleansing_products": {
+            "name": "Cleansing Products",
+            "product_groups": {
+              "shampoos": {
+                "name": "Shampoos",
+                "products": [
+                  "Clarifying Shampoos",
+                  "Moisturizing Shampoos", 
+                  "Color-Safe Shampoos",
+                  "Sulfate-Free Shampoos",
+                  "Dry Shampoos",
+                  "Anti-Dandruff Shampoos",
+                  "Volumizing Shampoos",
+                  "Curl-Specific Shampoos",
+                  "Baby Shampoos",
+                  "Medicated Shampoos"
+                ]
+              },
+              "co_washes_cleansing_conditioners": {
+                "name": "Co-washes & Cleansing Conditioners",
+                "products": [
+                  "Cleansing Conditioners",
+                  "Low-Poo Products",
+                  "No-Poo Products",
+                  "Micellar Cleansers"
+                ]
+              }
+            }
+          },
+          "conditioning_products": {
+            "name": "Conditioning Products", 
+            "product_groups": {
+              "rinse_out_conditioners": {
+                "name": "Rinse-out Conditioners",
+                "products": [
+                  "Daily Conditioners",
+                  "Deep Conditioners",
+                  "Color-Safe Conditioners",
+                  "Volumizing Conditioners",
+                  "Curl-Specific Conditioners",
+                  "Protein Conditioners",
+                  "Moisturizing Conditioners"
+                ]
+              },
+              "leave_in_treatments": {
+                "name": "Leave-in Treatments",
+                "products": [
+                  "Leave-in Conditioners",
+                  "Hair Serums",
+                  "Hair Oils",
+                  "Heat Protectants",
+                  "Detangling Sprays",
+                  "Hair Primers",
+                  "Split End Treatments"
+                ]
+              }
+            }
+          },
+          "styling_products": {
+            "name": "Styling Products",
+            "product_groups": {
+              "gels_styling_creams": {
+                "name": "Gels & Styling Creams",
+                "products": [
+                  "Hair Gels",
+                  "Styling Creams",
+                  "Hair Wax/Pomade",
+                  "Hair Mousse/Foam",
+                  "Curl Creams",
+                  "Hair Paste",
+                  "Hair Clay"
+                ]
+              },
+              "sprays_finishing_products": {
+                "name": "Sprays & Finishing Products",
+                "products": [
+                  "Hair Sprays",
+                  "Texturizing Sprays",
+                  "Sea Salt Sprays",
+                  "Shine Sprays",
+                  "Volume Sprays",
+                  "Anti-Humidity Sprays",
+                  "Thermal Protection Sprays"
+                ]
+              }
+            }
+          },
+          "hair_color_products": {
+            "name": "Hair Color Products",
+            "product_groups": {
+              "hair_dyes_colors": {
+                "name": "Hair Dyes & Colors",
+                "products": [
+                  "Permanent Hair Color",
+                  "Semi-Permanent Color",
+                  "Temporary Color",
+                  "Hair Chalk/Color Sprays",
+                  "Color-Depositing Conditioners",
+                  "Hair Toners",
+                  "Root Touch-Up Products"
+                ]
+              }
+            }
+          },
+          "hair_treatment_products": {
+            "name": "Hair Treatment Products",
+            "product_groups": {
+              "masks_deep_treatments": {
+                "name": "Masks & Deep Treatments",
+                "products": [
+                  "Hair Masks",
+                  "Protein Treatments",
+                  "Moisturizing Treatments",
+                  "Repair Treatments",
+                  "Scalp Masks",
+                  "Overnight Treatments",
+                  "Bond Building Treatments"
+                ]
+              }
+            }
+          },
+          "hair_growth_products": {
+            "name": "Hair Growth Products",
+            "product_groups": {
+              "hair_growth_serums": {
+                "name": "Hair Growth Serums",
+                "products": [
+                  "Growth Stimulating Serums",
+                  "Hair Loss Prevention Products",
+                  "Scalp Stimulating Treatments",
+                  "DHT Blockers",
+                  "Follicle Strengthening Products"
+                ]
+              }
+            }
+          },
+          "scalp_care_products": {
+            "name": "Scalp Care Products",
+            "product_groups": {
+              "scalp_treatments": {
+                "name": "Scalp Treatments",
+                "products": [
+                  "Scalp Scrubs",
+                  "Scalp Tonics",
+                  "Anti-Dandruff Treatments",
+                  "Scalp Moisturizers",
+                  "Scalp Serums",
+                  "Scalp Oils"
+                ]
+              }
+            }
+          },
+          "hair_accessories": {
+            "name": "Hair Accessories",
+            "product_groups": {
+              "hair_clips_bands": {
+                "name": "Hair Clips & Bands",
+                "products": [
+                  "Hair Clips",
+                  "Hair Ties",
+                  "Headbands",
+                  "Bobby Pins",
+                  "Hair Barrettes",
+                  "Hair Scrunchies",
+                  "Hair Pins"
+                ]
+              }
+            }
+          },
+          "hair_tools_non_powered": {
+            "name": "Hair Tools (Non-Powered)",
+            "product_groups": {
+              "combs_brushes": {
+                "name": "Combs & Brushes",
+                "products": [
+                  "Wide-Tooth Combs",
+                  "Detangling Brushes",
+                  "Round Brushes",
+                  "Paddle Brushes",
+                  "Boar Bristle Brushes",
+                  "Teasing Combs",
+                  "Rat Tail Combs"
+                ]
+              }
+            }
+          },
+          "hair_tools_powered": {
+            "name": "Hair Tools (Powered)",
+            "product_groups": {
+              "hair_dryers_styling_tools": {
+                "name": "Hair Dryers & Styling Tools",
+                "products": [
+                  "Hair Dryers",
+                  "Curling Irons",
+                  "Hair Straighteners",
+                  "Hot Rollers",
+                  "Hair Clippers",
+                  "Curling Wands",
+                  "Multi-Styling Tools"
+                ]
+              }
+            }
+          },
+          "other_hair_care": {
+            "name": "Other Hair Care",
+            "product_groups": {
+              "hair_care_variety_packs": {
+                "name": "Hair Care Variety Packs",
+                "products": [
+                  "Travel Sets",
+                  "Gift Sets",
+                  "Trial Sets",
+                  "Salon Sets",
+                  "Professional Kits"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "hair_removal_masking_products": {
+        "name": "Hair Removal/Masking Products",
+        "subcategories": {
+          "shaving_products": {
+            "name": "Shaving Products",
+            "product_groups": {
+              "razors_blades": {
+                "name": "Razors & Blades",
+                "products": [
+                  "Disposable Razors",
+                  "Safety Razors",
+                  "Electric Razors",
+                  "Replacement Blades",
+                  "Straight Razors"
+                ]
+              }
+            }
+          },
+          "hair_removal_products": {
+            "name": "Hair Removal Products",
+            "product_groups": {
+              "hair_removal_creams": {
+                "name": "Hair Removal Creams",
+                "products": [
+                  "Depilatory Creams",
+                  "Hair Removal Gels",
+                  "Sensitive Skin Formulas",
+                  "Face Hair Removal Creams"
+                ]
+              }
+            }
+          },
+          "depilation_products": {
+            "name": "Depilation Products",
+            "product_groups": {
+              "waxes_strips": {
+                "name": "Waxes & Strips",
+                "products": [
+                  "Hot Wax",
+                  "Cold Wax Strips",
+                  "Sugar Wax",
+                  "Epilators",
+                  "Wax Warmers"
+                ]
+              }
+            }
+          },
+          "bleaching_lightening_products": {
+            "name": "Bleaching/Lightening Products",
+            "product_groups": {
+              "hair_bleaching_products": {
+                "name": "Hair Bleaching Products",
+                "products": [
+                  "Facial Hair Bleach",
+                  "Body Hair Bleach",
+                  "Bleaching Creams",
+                  "Lightening Gels"
+                ]
+              }
+            }
+          },
+          "hair_removal_accessories": {
+            "name": "Hair Removal Accessories",
+            "product_groups": {
+              "shaving_accessories": {
+                "name": "Shaving Accessories",
+                "products": [
+                  "Shaving Brushes",
+                  "Shaving Bowls",
+                  "Razor Stands",
+                  "After-Shave Products",
+                  "Shaving Creams/Gels"
+                ]
+              }
+            }
+          },
+          "other_hair_removal": {
+            "name": "Other Hair Removal",
+            "product_groups": {
+              "hair_removal_variety_packs": {
+                "name": "Hair Removal Variety Packs",
+                "products": [
+                  "Shaving Kits",
+                  "Hair Removal Sets",
+                  "Travel Shaving Sets",
+                  "Grooming Kits"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "product_attributes": {
+    "basic_attributes": {
+      "hair_type": {
+        "type": "select",
+        "options": ["Oily", "Dry", "Normal", "Combination", "All Hair Types"]
+      },
+      "hair_texture": {
+        "type": "select", 
+        "options": ["Fine", "Medium", "Thick", "Coarse", "All Textures"]
+      },
+      "hair_concern": {
+        "type": "multi_select",
+        "options": ["Volume", "Damage Repair", "Color Protection", "Anti-Frizz", "Curl Definition", "Shine", "Strengthening", "Moisturizing", "Oil Control", "Scalp Care", "Hair Growth", "Thickening"]
+      },
+      "application_method": {
+        "type": "select",
+        "options": ["Rinse-Out", "Leave-In", "Spray", "Foam", "Cream", "Oil", "Gel", "Powder", "Wax", "Clay"]
+      },
+      "size_volume": {
+        "type": "text",
+        "validation": "Include unit (ml, oz, g, etc.)"
+      },
+      "scent": {
+        "type": "text",
+        "examples": ["Unscented", "Floral", "Citrus", "Vanilla", "Fresh", "Herbal"]
+      }
+    },
+    "formulation_attributes": {
+      "sulfate_free": {
+        "type": "boolean"
+      },
+      "paraben_free": {
+        "type": "boolean"
+      },
+      "silicone_free": {
+        "type": "boolean"
+      },
+      "organic": {
+        "type": "boolean"
+      },
+      "vegan": {
+        "type": "boolean"
+      },
+      "cruelty_free": {
+        "type": "boolean"
+      },
+      "color_safe": {
+        "type": "boolean"
+      },
+      "heat_protection": {
+        "type": "select",
+        "options": ["None", "Up to 350°F", "Up to 400°F", "Up to 450°F", "Professional Grade"]
+      },
+      "uv_protection": {
+        "type": "boolean"
+      },
+      "dermatologist_tested": {
+        "type": "boolean"
+      }
+    },
+    "advanced_attributes": {
+      "key_ingredients": {
+        "type": "multi_select",
+        "options": ["Keratin", "Argan Oil", "Coconut Oil", "Biotin", "Collagen", "Hyaluronic Acid", "Peptides", "Vitamins", "Plant Extracts", "Essential Oils", "Probiotics", "Ceramides", "DHT Blockers", "Minoxidil", "Caffeine", "Niacinamide"]
+      },
+      "technology": {
+        "type": "multi_select", 
+        "options": ["Fermented Ingredients", "Microbiome Care", "pH Balancing", "Anti-Aging", "Bond Building", "Color Lock", "Thermal Protection", "Scalp Stimulation", "Follicle Strengthening"]
+      },
+      "hair_porosity": {
+        "type": "select",
+        "options": ["Low Porosity", "High Porosity", "Normal Porosity", "All Porosity Levels"]
+      },
+      "specialty_features": {
+        "type": "multi_select",
+        "options": ["Anti-Dandruff", "Anti-Lice", "Scalp Soothing", "Growth Stimulating", "Thickening", "Detangling", "Anti-Static", "Humidity Resistant", "Long-Lasting Hold", "Flexible Hold", "Strong Hold"]
+      },
+      "professional_grade": {
+        "type": "boolean"
+      },
+      "salon_quality": {
+        "type": "boolean"
+      }
+    },
+    "product_details": {
+      "brand": {
+        "type": "text",
+        "required": true
+      },
+      "product_line": {
+        "type": "text",
+        "required": false
+      },
+      "product_name": {
+        "type": "text", 
+        "required": true
+      },
+      "description": {
+        "type": "textarea",
+        "required": true
+      },
+      "price_range": {
+        "type": "select",
+        "options": ["Under $10", "$10-$20", "$20-$30", "$30-$50", "$50-$100", "Over $100"]
+      },
+      "target_demographic": {
+        "type": "multi_select",
+        "options": ["Women", "Men", "Kids", "Teens", "Professional Use", "All Ages"]
+      },
+      "usage_frequency": {
+        "type": "select",
+        "options": ["Daily", "Weekly", "Bi-Weekly", "Monthly", "As Needed"]
+      }
+    }
+  },
+  "classification_rules": {
+    "hierarchy_levels": [
+      "segment",
+      "family", 
+      "brand",
+      "product_line",
+      "category",
+      "subcategory",
+      "product_group",
+      "product_type"
+    ],
+    "primary_classification": "Function-based (subcategory determined by primary purpose)",
+    "secondary_classification": "Hair type and concern specialization",
+    "keyword_mapping": {
+      "shampoo": "hair_care_products.cleansing_products.shampoos",
+      "conditioner": "hair_care_products.conditioning_products.rinse_out_conditioners",
+      "serum": "hair_care_products.conditioning_products.leave_in_treatments",
+      "oil": "hair_care_products.conditioning_products.leave_in_treatments",
+      "spray": "hair_care_products.styling_products.sprays_finishing_products",
+      "gel": "hair_care_products.styling_products.gels_styling_creams",
+      "mask": "hair_care_products.hair_treatment_products.masks_deep_treatments",
+      "color": "hair_care_products.hair_color_products.hair_dyes_colors",
+      "growth": "hair_care_products.hair_growth_products.hair_growth_serums",
+      "scalp": "hair_care_products.scalp_care_products.scalp_treatments",
+      "razor": "hair_removal_masking_products.shaving_products.razors_blades",
+      "wax": "hair_removal_masking_products.depilation_products.waxes_strips"
+    },
+    "validation_rules": [
+      "Each product must have at least one subcategory and product_group",
+      "Hair type and hair concern are highly recommended for hair care products",
+      "Application method should match product group",
+      "Size/volume must include units",
+      "Price range helps with market positioning",
+      "Professional tools should be marked as professional_grade",
+      "Growth products must specify key active ingredients"
+    ]
+  },
+  "examples": [
+    {
+      "product_name": "Pantene Pro-V Daily Moisture Renewal Shampoo",
+      "classification": {
+        "segment": "Beauty/Personal Care/Hygiene",
+        "family": "Hair Products",
+        "brand": "JTV",
+        "product_line": "Pro-V Daily Moisture Renewal",
+        "category": "Hair Care Products",
+        "subcategory": "Cleansing Products",
+        "product_group": "Shampoos",
+        "product_type": "Moisturizing Shampoos"
+      },
+      "attributes": {
+        "hair_type": "Dry",
+        "hair_concern": ["Moisturizing", "Damage Repair"],
+        "application_method": "Rinse-Out",
+        "size_volume": "12.6 fl oz",
+        "sulfate_free": false,
+        "color_safe": true,
+        "key_ingredients": ["Vitamins", "Plant Extracts"],
+        "price_range": "$10-$20",
+        "usage_frequency": "Daily"
+      }
+    },
+    {
+      "product_name": "Advanced Hair Growth Serum with DHT Blockers",
+      "classification": {
+        "segment": "Beauty/Personal Care/Hygiene",
+        "family": "Hair Products",
+        "brand": "JTV",
+        "product_line": "Hair Growth Solutions",
+        "category": "Hair Care Products",
+        "subcategory": "Hair Growth Products",
+        "product_group": "Hair Growth Serums",
+        "product_type": "DHT Blockers"
+      },
+      "attributes": {
+        "hair_type": "All Hair Types",
+        "hair_concern": ["Hair Growth", "Thickening"],
+        "application_method": "Leave-In",
+        "size_volume": "2 fl oz",
+        "sulfate_free": true,
+        "paraben_free": true,
+        "key_ingredients": ["DHT Blockers", "Caffeine", "Peptides"],
+        "technology": ["Scalp Stimulation", "Follicle Strengthening"],
+        "price_range": "$50-$100",
+        "usage_frequency": "Daily"
+      }
+    },
+    {
+      "product_name": "Professional Ionic Hair Dryer 2000W",
+      "classification": {
+        "segment": "Beauty/Personal Care/Hygiene",
+        "family": "Hair Products",
+        "brand": "JTV",
+        "product_line": "Professional Styling Tools",
+        "category": "Hair Care Products",
+        "subcategory": "Hair Tools (Powered)",
+        "product_group": "Hair Dryers & Styling Tools",
+        "product_type": "Hair Dryers"
+      },
+      "attributes": {
+        "hair_type": "All Hair Types",
+        "application_method": "Tool",
+        "professional_grade": true,
+        "salon_quality": true,
+        "technology": ["Thermal Protection"],
+        "specialty_features": ["Anti-Static"],
+        "price_range": "$50-$100",
+        "target_demographic": ["Professional Use", "All Ages"]
+      }
+    }
+  ]
+}
